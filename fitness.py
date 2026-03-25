@@ -17,7 +17,6 @@ def calcular_fitness(individuo):
     capacidad_salon = 0
     equipamiento_salon = 0
 
-    # Comparar cada par de genes
     for i in range(len(individuo)):
         for j in range(i + 1, len(individuo)):
             clase1 = individuo[i]
